@@ -4,24 +4,6 @@
 Spotify Clone made by only using HTML, CSS, JS. Spotify is a music streaming platform, where you can listen to your songs anywhere anytime you want! Enjoy
 
 
-## Screenshots
-
-Log In
-
-![App Screenshot](https://github.com/BasimAhmedKhan/Spotify-Clone/blob/main/Readme%20Resources/login.png)
-
-Home
-
-![App Screenshot](https://github.com/BasimAhmedKhan/Spotify-Clone/blob/main/Readme%20Resources/home.png)
-
-About Us
-
-![App Screenshot](https://github.com/BasimAhmedKhan/Spotify-Clone/blob/main/Readme%20Resources/about.png)
-
-Library
-
-![App Screenshot](https://github.com/BasimAhmedKhan/Spotify-Clone/blob/main/Readme%20Resources/library.png)
-
 ## Support
 
 If you like my work, feel free to:
